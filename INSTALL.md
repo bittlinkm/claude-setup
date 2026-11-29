@@ -109,7 +109,7 @@ Verifizieren: `npx ctx7@latest whoami`
 npx skills add dotnet/skills@dotnet-webapi -g -y
 ```
 
-## UI/UX Pro Max Skill (Design-System für neue Seiten, braucht Python 3)
+## UI/UX Pro Max Skill (Design-Entwurf oder Review einer Vorlage, braucht Python 3)
 Wann er dran ist, regelt `~/.playbook/topics/design.md`. Nicht im Repo
 versioniert (`.gitignore`).
 ```
