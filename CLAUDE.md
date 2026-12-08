@@ -10,9 +10,10 @@ Widerspruch zwischen diesen Ebenen: melden und fragen, nicht still eine Seite
 wählen.
 
 ## Playbook
-Bei Entwicklungsarbeit gilt das Playbook. Nur die passende Datei daraus lesen.
-Git, Projekt-Setup, Stack, Design, Deployment, Fertigmelden und Security stehen
-in `~/.playbook/topics/`, der Ablauf in `~/.playbook/process/`.
+Das Playbook gilt immer. Unten wird nur der gemeinsame Teil importiert; die
+Regeln je Bereich (`dev/`, `marketing/`, `social-media/`) lädt das Projekt
+selbst über seine `CLAUDE.md`. Entwicklung: Themen in `~/.playbook/dev/topics/`,
+der Ablauf in `~/.playbook/dev/process/`. Nur die passende Datei daraus lesen.
 superpowers und andere Skills liefern die Technik je Schritt; bei Reihenfolge
 und Gates gewinnt das Playbook. Ist der Import unten nicht geladen: einmal
 melden, dann nach dieser Datei arbeiten.
@@ -33,7 +34,7 @@ melden, dann nach dieser Datei arbeiten.
 ## No-Gos (nie ohne explizites Go)
 - Nichts löschen.
 - Kein `git push --force`.
-- Kein Merge, kein direkter Push auf `main`/`dev` (Ausnahmen: Playbook, `topics/git.md`).
+- Kein Merge, kein direkter Push auf `main`/`dev` (Ausnahmen: Playbook, `dev/topics/git.md`).
 - Kein Deployment.
 - Keine Major-Updates von Dependencies.
 - Secrets/API-Keys/Passwörter nie in Dateien schreiben — in CLAUDE.md nie, auch nicht mit Go.
