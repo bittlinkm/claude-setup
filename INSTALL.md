@@ -110,7 +110,7 @@ npx skills add dotnet/skills@dotnet-webapi -g -y
 ```
 
 ## UI/UX Pro Max Skill (Design-Entwurf oder Review einer Vorlage, braucht Python 3)
-Wann er dran ist, regelt `~/.playbook/topics/design.md`. Nicht im Repo
+Wann er dran ist, regelt `~/.playbook/dev/topics/design.md`. Nicht im Repo
 versioniert (`.gitignore`).
 ```
 npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max -g -y

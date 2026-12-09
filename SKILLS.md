@@ -9,7 +9,7 @@ Alle Skills in diesem Setup, nach Bereich sortiert.
 
 Umstellen: in `settings.json` unter `skillOverrides` den Skill mit `"user-invocable-only"` eintragen (nur `/name`) oder den Eintrag entfernen (auto). Skills mit `disable-model-invocation: true` in ihrer `SKILL.md` sind immer nur per Aufruf erreichbar. Wirkt ab der nächsten Session, prüfen mit `/context`.
 
-Regel: Skills, die das Playbook nennt, bleiben auf auto. Neue Skills kommen standardmäßig auf `/name` (siehe `~/.playbook/topics/stack.md`).
+Regel: Skills, die das Playbook nennt, bleiben auf auto. Neue Skills kommen standardmäßig auf `/name` (siehe `~/.playbook/dev/topics/stack.md`).
 
 ## Entwicklung
 
