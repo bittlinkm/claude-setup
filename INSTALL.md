@@ -17,7 +17,7 @@ enthält CLAUDE.md/Skills/Settings direkt die Claude-spezifischen Regeln.
 `CLAUDE.md` importiert `~/.playbook/AGENTS.md`. Ohne das Playbook gelten nur
 die Kurzregeln und No-Gos aus `CLAUDE.md`.
 ```
-git clone https://github.com/bittlinkm/playbook.git $HOME/.playbook
+git clone https://github.com/bittlinkm/ai-playbook.git $HOME/.playbook
 cp $HOME/.playbook/guidelines/sources.example.json $HOME/.playbook/guidelines/sources.json
 ```
 In `sources.json` die eigenen Quellen eintragen (Datei wird nie committet),
