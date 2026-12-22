@@ -36,6 +36,7 @@ Regel: Skills, die das Playbook nennt, bleiben auf auto. Neue Skills kommen stan
 | Skill | Laden | Wofür |
 |---|---|---|
 | `impeccable` | auto | Frontend entwerfen, überarbeiten, prüfen, animieren |
+| `hallmark` | auto | Neue Seiten und Redesigns: Aufbau, Design-System, Linter `sloplint` |
 | `ui-ux-pro-max` | auto | UI/UX-Wissen: Stile, Paletten, Fonts, Review eines Designs |
 | `excalidraw-diagram` | auto | Diagramme als Excalidraw-Datei |
 

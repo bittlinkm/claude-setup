@@ -109,7 +109,15 @@ Verifizieren: `npx ctx7@latest whoami`
 npx skills add dotnet/skills@dotnet-webapi -g -y
 ```
 
-## UI/UX Pro Max Skill (Design-Entwurf oder Review einer Vorlage, braucht Python 3)
+## Hallmark Skill (Aufbau und Design-System für neue Seiten und Redesigns)
+Wann er dran ist, regelt `~/.playbook/dev/topics/design.md`. Nicht im Repo
+versioniert (`.gitignore`). Seine eigenen Skripte `install.mjs` und
+`install-hook.mjs` nicht ausführen.
+```
+npx skills add https://github.com/Nutlope/hallmark --skill hallmark -g -y
+```
+
+## UI/UX Pro Max Skill (Ideen für Palette und Schriften ohne eigene Marke, braucht Python 3)
 Wann er dran ist, regelt `~/.playbook/dev/topics/design.md`. Nicht im Repo
 versioniert (`.gitignore`).
 ```
