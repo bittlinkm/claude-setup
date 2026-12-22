@@ -53,7 +53,7 @@ skills/impeccable/scripts/bin/
 skills/ext-*
 agents/ext-*
 
-# Third-party skills installed with `npx skills add` (hyperframes, ui-ux-pro-max)
+# Third-party skills installed with `npx skills add` (hyperframes, ui-ux-pro-max, hallmark)
 skills/general-video/
 skills/hyperframes/
 skills/hyperframes-*/
@@ -61,3 +61,4 @@ skills/media-use/
 skills/reverse-any-video/
 skills/style-sampling/
 skills/ui-ux-pro-max/
+skills/hallmark
