@@ -81,13 +81,13 @@ test('does not ask for them without a lock', { skip }, (t) => {
 });
 
 test('an internal error does not switch the lock off', { skip }, (t) => {
-  const env = setup(t, { core: 'module.exports = { checkLock: (d) => ({ state: "active", root: d, story: "s", files: [{}] }) };' });
+  const env = setup(t, { core: 'module.exports = { checkLock: (d) => ({ state: "active", root: d, story: "s", files: [null] }) };' });
   const r = edit(env, path.join(env.root, 'a.test.ts'));
   assert.equal(r.code, 2, r.out + r.err);
 });
 
 test('an internal error without a lock stays out of the way', { skip }, (t) => {
-  const env = setup(t, { lock: false, core: 'module.exports = { checkLock: (d) => ({ state: "active", root: d, story: "s", files: [{}] }) };' });
+  const env = setup(t, { lock: false, core: 'module.exports = { checkLock: (d) => ({ state: "active", root: d, story: "s", files: [null] }) };' });
   const r = edit(env, path.join(env.root, 'a.test.ts'));
   assert.equal(r.code, 0, r.err);
 });
@@ -133,7 +133,7 @@ test('inherited git variables do not switch the lock off', { skip }, (t) => {
 });
 
 test('an internal error while a notebook is edited does not switch the lock off', { skip }, (t) => {
-  const env = setup(t, { core: 'module.exports = { checkLock: (d) => ({ state: "active", root: d, story: "s", files: [{}] }) };' });
+  const env = setup(t, { core: 'module.exports = { checkLock: (d) => ({ state: "active", root: d, story: "s", files: [null] }) };' });
   const r = raw(env, 'NotebookEdit', { notebook_path: path.join(env.root, 'a.test.ts') }, { cwd: env.home });
   assert.equal(r.code, 2, r.out + r.err);
 });

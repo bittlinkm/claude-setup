@@ -16,7 +16,18 @@ const windows = process.platform === 'win32';
 
 // A PATH that has sh, cat and grep but no node.
 const shPath = spawnSync('sh', ['-c', windows ? 'cygpath -w "$(command -v sh)"' : 'command -v sh'], { encoding: 'utf8' }).stdout.trim();
-const withoutNode = path.dirname(shPath);
+const withoutNode = windows ? path.dirname(shPath) : linkedTools();
+
+// On Linux node may be installed next to sh, so link only the tools the wrapper needs.
+function linkedTools() {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bare-path-'));
+  process.on('exit', () => fs.rmSync(dir, { recursive: true, force: true }));
+  for (const tool of ['sh', 'cat', 'grep', 'sed']) {
+    const file = spawnSync('sh', ['-c', `command -v ${tool}`], { encoding: 'utf8' }).stdout.trim();
+    fs.symlinkSync(file, path.join(dir, tool));
+  }
+  return dir;
+}
 
 const fake = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'node hook-')), 'fake.js');
 fs.writeFileSync(fake, "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{process.stdout.write(JSON.stringify({args:process.argv.slice(2),input:s}));process.exitCode=Number(process.argv[3]||0)});");
